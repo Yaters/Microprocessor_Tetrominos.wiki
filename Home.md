@@ -1,4 +1,4 @@
-Welcome to the Microprocessor_Tetris wiki! This wiki is just to demonstrate that we actually have a working project, and describe a bit how it works. The project was made by a group of 4 for ECSE 444 (Microprocessors) in McGill University. It was the final project of the year, worked on over April 2022 in parallel with final exams.
+Welcome to the Microprocessor_Tetrominos wiki! This wiki is just to demonstrate that we actually have a working project, and describe a bit how it works. The project was made by a group of 4 for ECSE 444 (Microprocessors) in McGill University. It was the final project of the year, worked on over April 2022 in parallel with final exams.
 
 In this project, we recreated a version of the game Tetris\* on a discovery kit, including keyboard inputs, music, graphical outputs, and fully functioning logic for points, block physics, and even start/pause/play/end!
 
