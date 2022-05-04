@@ -4,7 +4,7 @@ This game is run using many aspects of the STM32L4S5 Discovery Kit (with the ARM
 
 **Sound**
 
-Sound is run by a DAC channel (channel 2) looping circularly over an array loaded into global memory. It is interrupt based, as multiple DMA-DAC channels was causing issues. Toggling the state pauses or resumes sound execution. Functionality for sound effects exists, but the raw wave data for the effects has not yet been extracted.
+Sound is run by a DAC channel (channel 2) looping circularly over an array loaded into global memory. It is interrupt based, as multiple DMA-DAC channels was causing issues. Toggling the state pauses or resumes sound output. Functionality for sound effects exists, but the raw wave data for the effects has not yet been extracted.
 
 **Input**
 
